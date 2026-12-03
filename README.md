@@ -1,5 +1,7 @@
 *This project has been created as part of the 42 curriculum by gtourdia*
 
+![Preview](https://github.com/sousampere/sousampere/blob/main/assets/fly-in.png?raw=true)
+
 # Description
 42_fly_in is a project of the 42 curriculum that aims to monitor a fleet of drones from a START zone to an END zone, with optimized path-finding.
 
